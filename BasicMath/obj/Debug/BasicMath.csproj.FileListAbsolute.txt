@@ -1,0 +1,7 @@
+D:\down\BasicMath\BasicMath\bin\Debug\BasicMath.exe.config
+D:\down\BasicMath\BasicMath\bin\Debug\BasicMath.exe
+D:\down\BasicMath\BasicMath\bin\Debug\BasicMath.pdb
+D:\down\BasicMath\BasicMath\obj\Debug\BasicMath.csproj.AssemblyReference.cache
+D:\down\BasicMath\BasicMath\obj\Debug\BasicMath.csproj.CoreCompileInputs.cache
+D:\down\BasicMath\BasicMath\obj\Debug\BasicMath.exe
+D:\down\BasicMath\BasicMath\obj\Debug\BasicMath.pdb
